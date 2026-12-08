@@ -1,0 +1,106 @@
+{
+  "title": "What If You Fell Into a Black Hole?",
+  "topic": "Black Holes",
+  "category": "space",
+  "duration": 30,
+  "tone": "mysterious",
+  "narration": {
+    "voice": "narrator-01",
+    "language": "en"
+  },
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "duration": 4,
+      "narration": "What would actually happen if you fell into a black hole?",
+      "visual": {
+        "type": "hook",
+        "background": "deep_space",
+        "objects": [
+          { "type": "astronaut", "position": "bottom", "animation": "float", "pose": "wave" }
+        ],
+        "cameraEffect": "static"
+      },
+      "captions": ["WHAT IF YOU FELL INTO", "**A BLACK HOLE?**"],
+      "soundEffects": ["space_ambience"]
+    },
+    {
+      "id": "scene-02-approach",
+      "duration": 6,
+      "narration": "Imagine our brave astronaut drifting toward a supermassive black hole. It looks like a perfect shadow — ringed by blazing hot gas.",
+      "visual": {
+        "type": "scientific_diagram",
+        "background": "nebula",
+        "objects": [
+          { "type": "black_hole", "position": "center", "animation": "pulse" },
+          { "type": "astronaut",  "position": "left",   "animation": "approach" }
+        ],
+        "cameraEffect": "zoom_in"
+      },
+      "captions": ["A **PERFECT SHADOW**", "RINGED BY FIRE"],
+      "soundEffects": ["space_ambience", "low_rumble"]
+    },
+    {
+      "id": "scene-03-event-horizon",
+      "duration": 7,
+      "narration": "The moment you cross the event horizon — the point of no return — not even light can escape. You are trapped forever.",
+      "visual": {
+        "type": "character_explanation",
+        "background": "nebula",
+        "objects": [
+          { "type": "astronaut", "position": "center", "animation": "float", "pose": "scared" }
+        ],
+        "cameraEffect": "zoom_in"
+      },
+      "captions": ["THE **EVENT HORIZON**", "POINT OF NO RETURN"],
+      "soundEffects": ["rising_tension"]
+    },
+    {
+      "id": "scene-04-spaghettification",
+      "duration": 7,
+      "narration": "Gravity pulls so intensely at your feet compared to your head that your body stretches — a process scientists actually call spaghettification.",
+      "visual": {
+        "type": "scientific_diagram",
+        "background": "nebula",
+        "objects": [
+          { "type": "black_hole",  "position": "center", "animation": "pulse" },
+          { "type": "astronaut",   "position": "bottom", "animation": "spaghettify" },
+          { "type": "text_label",  "text": "TIDAL FORCES", "color": "#A78BFA", "position": "left", "animation": "fade_in" }
+        ],
+        "cameraEffect": "zoom_in"
+      },
+      "captions": ["**SPAGHETTIFICATION**", "STRETCHED LIKE PASTA"],
+      "soundEffects": ["cinematic_impact"]
+    },
+    {
+      "id": "scene-05-time-dilation",
+      "duration": 6,
+      "narration": "To someone watching from afar, time slows to a crawl near the event horizon. You appear to freeze — forever suspended at the edge of oblivion.",
+      "visual": {
+        "type": "character_explanation",
+        "background": "deep_space",
+        "objects": [
+          { "type": "astronaut", "position": "center", "animation": "idle", "pose": "point" }
+        ],
+        "cameraEffect": "static"
+      },
+      "captions": ["TIME SLOWS DOWN", "**NEAR THE EDGE**"],
+      "soundEffects": ["electronic_hum"]
+    },
+    {
+      "id": "scene-06-outro",
+      "duration": 4,
+      "narration": "Space is unimaginably extreme. And somehow, that makes it even more fascinating.",
+      "visual": {
+        "type": "outro",
+        "background": "deep_space",
+        "objects": [
+          { "type": "astronaut", "position": "center", "animation": "wave" }
+        ],
+        "cameraEffect": "static"
+      },
+      "captions": ["SPACE IS **EXTREME**", "Follow for more! 🚀"],
+      "soundEffects": []
+    }
+  ]
+}
